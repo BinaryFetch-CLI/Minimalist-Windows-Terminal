@@ -72,7 +72,7 @@ Download from:
 3. Backup your existing config:
    ```json
    // Save a copy somewhere safe
-````
+
 
 4. Copy a config from `Config/`
 5. Paste it into your Windows Terminal settings
@@ -179,3 +179,4 @@ If you find this useful:
 Happy customizing 🚀
 
 ```
+
