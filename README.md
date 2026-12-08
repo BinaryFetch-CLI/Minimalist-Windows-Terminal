@@ -6,7 +6,7 @@ A curated collection of **Windows Terminal configurations**, **themes**, and **f
 This repository is designed so **anyone**—from beginners to power users—can quickly personalize their terminal without digging through documentation or trial-and-error.
 
 ---
-![Alt text](https://github.com/InterCentury/My-Terminal-Config-/blob/main/Previews/terminal_preview_1.png?raw=true)
+<img width="1359" height="757" alt="Screenshot 2026-12-02 180131" src="https://github.com/user-attachments/assets/f6503483-5476-4679-a570-353d1d334daa" />
 ## ✨ Features
 
 - 🎨 Pre-made **terminal themes**
@@ -14,6 +14,7 @@ This repository is designed so **anyone**—from beginners to power users—can 
 - 🔤 Nerd Fonts & programming-friendly fonts
 - ⚡ Minimal, clean, and readable setups
 - 🆓 Free & open-source (MIT License)
+
 
 ---
 
